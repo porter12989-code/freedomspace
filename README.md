@@ -18,6 +18,26 @@
 - **锁定计划、防卸载**：减少冲动停用或卸载
 - **离线授权**：用申请码在本地激活，不需要账号或在线服务器
 
+## Freedom Space
+
+**Freedom Space** is an Android app for locking your phone, either on demand or on a schedule. It can lock the whole device, limit individual apps, and block every entry point to WeChat Channels, so you can step away from your phone when you want and give your attention back to life, work, and sleep.
+
+Freedom Space has no network features and does not need an internet connection. You can download the app and try it for free.
+
+During a lock session, you can still use essentials such as the phone and camera, plus any apps you have added to the allowlist.
+
+### Main features
+
+- **Standard Mode and Strict Mode**: Start a timed lock session manually, allowing only the apps chosen for that session
+- **Scheduled Mode and Sleep Protection**: Start protection automatically by date, time, and repeat rules
+- **Focus Rhythm**: Alternate focus and break sessions
+- **Break Protection**: Trigger a rest lock after a period of use
+- **App Reminders and App Limits**: Remind you to pause, or limit an app by duration, day of week, or blocked hours
+- **WeChat Channels blocking**: Block every entry point to WeChat Channels, without locking the whole phone or disabling WeChat entirely
+- **Freedom Notes, history, and stats**: Keep records and review your usage locally
+- **Lock Plan and uninstall protection**: Make it harder to turn off or uninstall on impulse
+- **Offline licensing**: Activate locally with a request code; no account or online server required
+
 ## 界面预览
 
 应用支持中文和英文。下列实机图为对照展示。
@@ -28,10 +48,10 @@
   <img src="docs/screenshots/home-zh-en.jpg" alt="自由空间首页，中英对照" width="860">
 </p>
 
-**保护中**：锁定期间仍可使用电话、信息、手电筒、相机、时钟等必要功能，也可打开自由笔记。
+**保护中**：锁定期间仍可使用电话、短信、手电筒、相机、时钟等必要功能，以及白名单应用，也可打开自由笔记。
 
 <p align="center">
-  <img src="docs/screenshots/protection-standard.jpg" alt="普通自由保护界面" width="360">
+  <img src="docs/screenshots/protection-zh-en.jpg" alt="普通自由保护界面，中英对照" width="860">
 </p>
 
 **计划**：睡眠守护、定时自由、专注节奏、疲劳保护，以及针对单个应用的限制。
