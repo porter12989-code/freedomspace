@@ -78,8 +78,20 @@ During a lock session, you can still use essentials such as the phone and camera
 
 本仓库只发布安装包，不含源代码。
 
+## Download
+
+Get the APK from [Releases](https://github.com/porter12989-code/freedomspace/releases). The current version is [1.0.7](https://github.com/porter12989-code/freedomspace/releases/tag/v1.0.7).
+
+This repository publishes the app package only, and does not include the source code.
+
 ## 激活
 
 2026 年 12 月 31 日前，可免费向开发者领取激活码，每人限领取 1 次、激活 1 台设备。之后及超出该名额的设备，高级版按每台 18 元购买。
 
 可通过邮箱 3113067271@qq.com 或闲鱼联系开发者，发送设备申请码获取离线激活码。
+
+## Activation
+
+Until December 31, 2026, you can request a free activation code from the developer. Each person may receive one code to activate one device. After that date, or for additional devices, the premium license is 18 yuan per device.
+
+Contact the developer by email at 3113067271@qq.com or via Xianyu (闲鱼). Send your device request code to receive an offline activation code.
